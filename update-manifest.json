@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22T01:31:11Z",
+  "updatedAt": "2026-12-01T21:43:24Z",
   "apps": {
     "com.justin.soundtosheetmusic": {
       "name": "Sound to Sheet Music",
-      "versionCode": 10,
-      "versionName": "1.4.1",
-      "apkUrl": "https://github.com/kc7rxe/justin-apps/releases/download/sound-to-sheet-v1.4.1/Sound-to-Sheet-1.4.1.apk",
-      "notes": "Fixed Check for updates: clearer error messages with the real cause, automatic retries, backup update servers, and a Download in browser option. Stale offline cache removed.",
-      "sha256": "4e527060e239b948feb002e3d2fd0a4b8ca8e7be031befd876e50a9aa3bf79d7",
-      "size": 4211781
+      "versionCode": 11,
+      "versionName": "1.4.2",
+      "apkUrl": "https://github.com/kc7rxe/justin-apps/releases/download/sound-to-sheet-v1.4.2/Sound-to-Sheet-1.4.2.apk",
+      "notes": "Held hummed notes stay one note. Pitch snaps to the 12 semitones and to the selected key, with smoothing and hysteresis so a slight wobble no longer splits a long tone into many notes.",
+      "sha256": "3cbd161a9bcd4662893a5d8aad85a2bffe8e6d64af8556835dfc2f21cb177b15",
+      "size": 4213727
     },
     "com.justin.schematicgenerator": {
       "name": "Schematic Generator",
