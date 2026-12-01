@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T21:43:24Z",
+  "updatedAt": "2026-12-01T21:51:39Z",
   "apps": {
     "com.justin.soundtosheetmusic": {
       "name": "Sound to Sheet Music",
-      "versionCode": 11,
-      "versionName": "1.4.2",
-      "apkUrl": "https://github.com/kc7rxe/justin-apps/releases/download/sound-to-sheet-v1.4.2/Sound-to-Sheet-1.4.2.apk",
-      "notes": "Held hummed notes stay one note. Pitch snaps to the 12 semitones and to the selected key, with smoothing and hysteresis so a slight wobble no longer splits a long tone into many notes.",
-      "sha256": "3cbd161a9bcd4662893a5d8aad85a2bffe8e6d64af8556835dfc2f21cb177b15",
-      "size": 4213727
+      "versionCode": 12,
+      "versionName": "1.4.3",
+      "apkUrl": "https://github.com/kc7rxe/justin-apps/releases/download/sound-to-sheet-v1.4.3/Sound-to-Sheet-1.4.3.apk",
+      "notes": "Auto key detection is now the default. The app guesses the key of your hum (and shows it), snaps notes to that scale, and falls back to all 12 notes if it isn't sure. You can still pick a key yourself.",
+      "sha256": "19d5f5d1b800f7a5aaaf4294dddb7dcb6ff661f6b4bbaea419d0f9713b2686d5",
+      "size": 4215315
     },
     "com.justin.schematicgenerator": {
       "name": "Schematic Generator",
